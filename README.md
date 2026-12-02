@@ -1,6 +1,6 @@
 # Keith Walker | Applied AI Portfolio
 
-**Houston City College | Associate of Applied Science in Artificial Intelligence**
+**Houston City College | A.A.S. in Artificial Intelligence (In Progress)**
 
 *Connecting Human-Centered Design with Artificial Intelligence*
 
@@ -136,6 +136,7 @@ Python, scikit-learn, pandas, NumPy, Matplotlib, and Jupyter Notebook.
 
 - [View AI DJ Project](AI-DJ-ITAI1371/)
 - [View AI DJ Jupyter Notebook](AI-DJ-ITAI1371/KeithWalker_ITAI1371_FinalProject.ipynb)
+- [View Model Evaluation Results](AI-DJ-ITAI1371/results/)
 
 ## Relevant Coursework
 
@@ -181,6 +182,7 @@ Additional completed coursework and technical projects will be incorporated as t
 - **GitHub:** [github.com/keithjwalkerjr1-UX](https://github.com/keithjwalkerjr1-UX)
 - **Design Portfolio:** [kwjrdesign.com](https://kwjrdesign.com)
 - **LinkedIn:** [linkedin.com/in/keithwalkerjr](https://linkedin.com/in/keithwalkerjr)
+- **Email:** [keithjwalkerjr1@gmail.com](mailto:keithjwalkerjr1@gmail.com)
 
 ---
 
